@@ -25,17 +25,17 @@ class LoginPage extends StatelessWidget {
       appBar: AppBar(
         title: const Text(
           "Login Screen",
-          style: TextStyle(color: Colors.white), // <- warna teks putih
+          style: TextStyle(color: Colors.white), 
         ),
         backgroundColor: Colors.blue,
-        iconTheme: const IconThemeData(color: Colors.white), // jika ada icon
+        iconTheme: const IconThemeData(color: Colors.white), 
       ),
       body: Center(
         child: SingleChildScrollView(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              // Logo Flutter
+              
               const FlutterLogo(size: 60),
 
               const SizedBox(height: 40),
